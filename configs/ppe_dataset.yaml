@@ -1,0 +1,9 @@
+path: C:\Users\khawl\Documents\Learning\projet\ppe_detection\data\yolo_ppe_dataset
+train: images/train
+val: images/val
+nc: 3
+names:
+  0: helmet
+  1: vest
+  2: person
+test: images/test

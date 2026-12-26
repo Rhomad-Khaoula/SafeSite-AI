@@ -1,0 +1,1 @@
+Dataset Construction Site Safety is not included because the archive exceeds GitHub standard 100 MB per-file limit. Roboflow source: https://universe.roboflow.com/roboflow-universe-projects/construction-site-safety/dataset/27.
