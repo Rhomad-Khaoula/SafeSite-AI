@@ -1,4 +1,4 @@
-# SafeVision PPE ? Sujet 17
+# SafeVision PPE  Sujet 17
 
 ## SafeSite AI — application web locale
 
