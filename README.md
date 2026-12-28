@@ -39,7 +39,7 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-## Pr?parer les donn?es
+## Prèparer les donnèes
 
 L?archive est d?j? incluse. Pour extraire et pr?parer les trois splits en 416?416 :
 
@@ -49,7 +49,7 @@ python -m src.dataset_utils --zip data/PPE-Dataset.zip
 
 La commande cr?e `data/raw/`, `data/yolo_ppe_dataset/` et r?g?n?re `configs/ppe_dataset.yaml` avec le chemin de ce checkout.
 
-## Entra?ner
+## Entrainer
 
 Le mod?le de d?part est `models/yolov8n.pt`. Entra?nement CPU conseill? pour une premi?re ex?cution :
 
@@ -59,7 +59,7 @@ python -m src.train --data configs/ppe_dataset.yaml --weights models/yolov8n.pt 
 
 Les poids du meilleur epoch sont copi?s vers `models/best_ppe.pt`; les journaux et courbes sont enregistr?s dans `outputs/training/`. Le temps CPU peut ?tre long sur 2 603 images. Pour acc?l?rer, utilisez `--device 0` si CUDA est configur?.
 
-## ?valuer et inf?rer
+## évaluer 
 
 ```powershell
 python -m src.inference --source data/yolo_ppe_dataset/images/test --weights models/best_ppe.pt --output-dir outputs/inference
